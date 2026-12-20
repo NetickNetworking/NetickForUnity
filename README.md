@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Netick 3 is out now!** This repository is for **Netick 2** (legacy). For new projects and the latest version, use **[Netick for GameObjects](https://github.com/NetickNetworking/NetickForGameObjects)** (or **[Netick SDK](https://github.com/NetickNetworking/NetickSDK)** for the native C core). Upgrading from Netick 2? See the **[Migrating from Netick 2](https://netick.net/docs/3/host-client/articles/migrating-from-netick-2.html)** guide and **[N2Porter](https://github.com/NetickNetworking/N2Porter)**.
+
 <img width="1581" height="575" alt="NetickGithubMain2" src="https://github.com/user-attachments/assets/4ade3ba8-b2f5-4731-97b2-c12cf8daaba5" />
 
 <p align="center">
